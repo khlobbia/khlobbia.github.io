@@ -19,7 +19,8 @@ body {
     }
 
     .portimg {
-        display: inline-block;
+        /*display: inline-block;*/
+        float: left;
         padding: 5px;
     }
 }
