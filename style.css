@@ -13,6 +13,11 @@ body {
     max-width: 1000px;
     margin: 0 auto;
 }
+.portimg{
+    position: relative;
+    padding: 5px;
+}
+
 @media (min-width: 768px) {
     html{
         font-size: 20px;
@@ -21,7 +26,6 @@ body {
     .portimg {
         /*display: inline-block;*/
         float: left;
-        padding: 5px;
     }
 }
 
